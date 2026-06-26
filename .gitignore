@@ -1,0 +1,64 @@
+# Created by gitignore.io
+# Templates: terraform, visualstudiocode
+
+############################
+# Terraform
+############################
+
+# Local Terraform directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI config
+.terraformrc
+terraform.rc
+
+############################
+# Visual Studio Code
+############################
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# VS Code Local History
+.history/
+
+# VS Code Extensions
+*.vsix
+
+############################
+# General
+############################
+
+# Linux/macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDE
+.idea/
